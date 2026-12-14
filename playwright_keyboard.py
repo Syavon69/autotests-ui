@@ -14,7 +14,7 @@ with sync_playwright() as playwright:
 
     # По символу имитируем нажатия клавиш для ввода текста
     for character in 'user@gmail.com':
-        # Добавляем задержку 300 мс для имитации реального ввода
+        # Добавляем задержку 250 мс для имитации реального ввода
         page.keyboard.press(character, delay=250)
 
     # Выделяем весь текст в поле Email с помощью комбинации клавиш Ctrl+A
