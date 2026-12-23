@@ -4,7 +4,6 @@ from playwright.sync_api import sync_playwright, Page, expect
 
 @pytest.mark.regression
 @pytest.mark.registration
-@pytest.mark.skip(reason="Решение поищем позже")
 def test_successful_registration(chromium_page: Page):
     chromium_page.goto("https://nikita-filonov.github.io/qa-automation-engineer-ui-course/#/auth/registration")
 
