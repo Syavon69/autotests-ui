@@ -21,12 +21,12 @@ class LoginPage(BasePage):
         expect(self.password_input).to_have_value(password)
 
     def click_login_button(self):
-        self.login_button.click()
         expect(self.login_button).to_be_visible()
+        self.login_button.click()
 
     def click_registration_link(self):
-        self.registration_link.click()
         expect(self.registration_link).to_be_visible()
+        self.registration_link.click()
 
     def check_visible_wrong_email_or_password_alert(self):
         expect(self.wrong_email_or_password_alert).to_be_visible()
